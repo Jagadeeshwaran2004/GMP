@@ -2,7 +2,6 @@
 # Good Manufacturing Practices (GMP)
 **1. What is GMP?**
 Good Manufacturing Practices (GMP) are guidelines followed in pharmaceutical industries to ensure that medicines are consistently manufactured, tested, and controlled according to quality and safety standards.
-
 GMP helps prevent contamination, manufacturing errors, mix-ups, and quality defects during pharmaceutical production.
 
 **2. Objectives of GMP**
@@ -12,6 +11,7 @@ GMP helps prevent contamination, manufacturing errors, mix-ups, and quality defe
 - Ensure accurate documentation and traceability.
 - Maintain equipment in good working condition.
 - Follow approved Standard Operating Procedures (SOPs).
+
 **3. Key Principles of GMP**
 Principle	Description
 Personnel Hygiene	Employees must follow proper hygiene and wear required protective clothing.
@@ -45,6 +45,7 @@ GMP practices followed by production operators include:
 - Deviation: Any departure from an approved procedure or established requirement.
 - CAPA: Corrective and Preventive Action.
 - Cross-contamination: Unintended transfer of material from one product or process to another.
+
 **6. Benefits of GMP**
 - Improves pharmaceutical product quality.
 - Protects patient safety.
@@ -52,6 +53,7 @@ GMP practices followed by production operators include:
 - Supports regulatory compliance.
 - Improves documentation and accountability.
 - Ensures consistent manufacturing processes.
+
 **7. Conclusion**
 GMP is an essential part of pharmaceutical manufacturing. Every employee involved in production must follow approved procedures, maintain hygiene, operate equipment correctly, and document activities accurately to ensure the quality and safety of pharmaceutical products.
 
