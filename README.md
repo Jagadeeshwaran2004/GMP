@@ -1,7 +1,7 @@
 # GMP
 # Good Manufacturing Practices (GMP)
 **1. What is GMP?**
-Good Manufacturing Practices (GMP) are guidelines followed in pharmaceutical industries to ensure that medicines are consistently manufactured, tested, and controlled according to quality and safety standards.
+  Good Manufacturing Practices (GMP) are guidelines followed in pharmaceutical industries to ensure that medicines are consistently manufactured, tested, and controlled according to quality and safety standards.
 GMP helps prevent contamination, manufacturing errors, mix-ups, and quality defects during pharmaceutical production.
 
 **2. Objectives of GMP**
