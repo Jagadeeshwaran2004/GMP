@@ -63,5 +63,5 @@ GMP practices followed by production operators include:
 
 GMP is an essential part of pharmaceutical manufacturing. Every employee involved in production must follow approved procedures, maintain hygiene, operate equipment correctly, and document activities accurately to ensure the quality and safety of pharmaceutical products.
 
-Note: These are general learning notes. Actual GMP requirements depend on the applicable regulations, approved procedures, and the company's quality system.
+
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/7b084cde-c244-4d63-8902-5636fcdfcd11" />
